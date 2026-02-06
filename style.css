@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    display: flex;
+    justify-content: center;
+    background-color: #212121;
+}
+
+table {
+    width: 600px;
+    margin: 10px;
+    border-collapse: collapse;
+}
+
+caption {
+    font-size: 25px;
+    margin: 10px 0 10px;
+    padding: 15px;
+    color: #ffffff;
+    background-color: #c4ce58;
+    text-align: left;
+}
+
+tr {
+    background-color: #535448;
+}
+
+th {
+    padding: 5px;
+    text-align: right;
+    font-size: 15px;
+    color: #eee7cc;
+    border: #837f6f 1px solid;
+    font-weight: 400;
+}
+
+tr:nth-child(1) th,
+tr:nth-child(5) th,
+tr:nth-child(12) th,
+tr:nth-child(18) th {
+    background-color: #48493e;
+    font-size: 16px;
+    color: #fffae6;
+    font-weight: bold;
+    padding: 30px 20px 10px 10px;
+}
+
+tr:nth-child(1) th:nth-child(2),
+tr:nth-child(18) th:nth-child(2) {
+    color: #d6c77e;
+    text-align: center;
+    padding: 30px 10px 10px 10px;
+}
+
+tr:nth-child(1) th:nth-child(3),
+tr:nth-child(18) th:nth-child(3) {
+    color: #bbccce;
+    text-align: center;
+    padding: 30px 10px 10px 10px;
+}
+
+tr:nth-child(19) th:nth-child(2),
+tr:nth-child(19) th:nth-child(3) {
+    font-size: 21px;
+    line-height: 20px;
+    font-weight: normal;
+}
+
+th:nth-child(1){
+    padding: 5px 20px 5px 5px;
+}
+
+th:nth-child(2),
+th:nth-child(3) {
+    text-align: center;
+    font-weight: bold;
+    border-left: #a8a8a8 2px dotted;
+}
+
+i {
+    font-size: 14px;
+    color: #b3ad99;
+    font-weight: 100;
+}
